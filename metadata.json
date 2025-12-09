@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Learning AI",
+  "description": "A full-stack style educational platform where teachers use Gemini AI to generate courses and students track learning streaks.",
+  "requestFramePermissions": []
+}
